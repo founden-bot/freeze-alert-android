@@ -1,5 +1,7 @@
 # Freeze Alert for Android
 
+[Get Freeze Alert for Pipes on Google Play](https://play.google.com/store/apps/details?id=now.waterdamagerepair.freeze) free in the US. Also available for [iPhone](https://apps.apple.com/us/app/freeze-alert-frozen-pipe-help/id6850825428).
+
 Free overnight forecasts for up to three US ZIP codes, with a choice of 20°F or 32°F reminders for each home. The shutoff note, checklist and burst pipe instructions work offline, in English and Spanish. There are no accounts, ads or tracking SDKs.
 
 Use JDK 21, Gradle 9.9.4 and Android SDK 37.2. Run `gradle testDebugUnitTest assembleDebug`. Install the debug APK on Android 8 or later. A standalone checkout includes the ZIP data in the app assets.
